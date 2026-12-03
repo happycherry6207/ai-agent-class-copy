@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1792 840" width="1792" height="840" font-family="Pretendard, 'Pretendard Variable', 'Malgun Gothic', sans-serif">
+<defs>
+  <filter id="sh" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#101113" flood-opacity="0.12"/></filter>
+  <filter id="shs" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#101113" flood-opacity="0.14"/></filter>
+  <marker id="ab" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1273c4"/></marker>
+  <marker id="ak" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#101113"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4.2" markerHeight="4.2" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#12a150"/></marker>
+</defs>
+
+<rect x="20" y="8" width="576" height="316" rx="14" fill="#fff" stroke="#c9ccd1" stroke-width="2" />
+<circle cx="58" cy="48" r="24" fill="#1273c4"/>
+<text x="58" y="57" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">1</text>
+<text x="100" y="57" font-size="28" font-weight="800" fill="#101113" text-anchor="start">폴더 열기 · 터미널 열기</text>
+<rect x="40" y="84" width="536" height="220" rx="8" fill="#1e1f22" stroke="#3a3d42" stroke-width="2" />
+<rect x="41" y="85" width="168" height="218" rx="7" fill="#252629" />
+<text x="54" y="114" font-size="15" font-weight="800" fill="#d7dadc" text-anchor="start">▾ rehearsal_shared</text>
+<text x="58" y="149.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ PM</text>
+<text x="58" y="177.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 박부장</text>
+<text x="58" y="205.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 이과장</text>
+<text x="58" y="233.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 정대리</text>
+<text x="58" y="261.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 최주임</text>
+<text x="58" y="289.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 김대표</text>
+<line x1="208" y1="194" x2="576" y2="194" stroke="#3a3d42" stroke-width="2"/>
+<text x="222" y="220" font-size="15" font-weight="700" fill="#8b9095" text-anchor="start">터미널</text>
+<text x="222" y="252" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">PS C:\…\rehearsal_shared&gt; </text>
+<rect x="517" y="98" width="39" height="38" rx="7" fill="#fff" stroke="#101113" stroke-width="2.5" />
+<text x="536.5" y="125" font-size="19" font-weight="800" fill="#101113" text-anchor="middle">`</text>
+<rect x="417" y="98" width="90" height="38" rx="7" fill="#fff" stroke="#101113" stroke-width="2.5" />
+<text x="462.0" y="125" font-size="19" font-weight="800" fill="#101113" text-anchor="middle">Ctrl</text>
+<rect x="608" y="8" width="576" height="316" rx="14" fill="#fff" stroke="#c9ccd1" stroke-width="2" />
+<circle cx="646" cy="48" r="24" fill="#1273c4"/>
+<text x="646" y="57" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">2</text>
+<text x="688" y="57" font-size="28" font-weight="800" fill="#101113" text-anchor="start">cd · PM 폴더 · Enter</text>
+<rect x="628" y="84" width="536" height="220" rx="8" fill="#1e1f22" stroke="#3a3d42" stroke-width="2" />
+<rect x="629" y="85" width="168" height="218" rx="7" fill="#252629" />
+<text x="642" y="114" font-size="15" font-weight="800" fill="#d7dadc" text-anchor="start">▾ rehearsal_shared</text>
+<rect x="634" y="130" width="156" height="25" rx="4" fill="#094771" stroke="#8fd0ff" stroke-width="1.5" />
+<text x="646" y="149.04" font-size="17" font-weight="600" fill="#d7dadc" text-anchor="start">▸ PM</text>
+<text x="646" y="177.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 박부장</text>
+<text x="646" y="205.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 이과장</text>
+<text x="646" y="233.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 정대리</text>
+<text x="646" y="261.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 최주임</text>
+<text x="646" y="289.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 김대표</text>
+<line x1="796" y1="194" x2="1164" y2="194" stroke="#3a3d42" stroke-width="2"/>
+<text x="810" y="220" font-size="15" font-weight="700" fill="#8b9095" text-anchor="start">터미널</text>
+<text x="810" y="252" font-size="17" font-weight="700" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">PS C:\…\rehearsal_shared&gt; cd </text>
+<rect x="918" y="150" width="130" height="38" rx="6" fill="#094771" stroke="#8fd0ff" stroke-width="2" />
+<text x="930" y="178" font-size="21" font-weight="700" fill="#fff" text-anchor="start">▸ PM</text>
+<rect x="1037" y="98" width="107" height="38" rx="7" fill="#fff" stroke="#101113" stroke-width="2.5" />
+<text x="1090.5" y="125" font-size="19" font-weight="800" fill="#101113" text-anchor="middle">Enter</text>
+<path d="M778 142 C818 132 868 154 914 168" fill="none" stroke="#cfe3f5" stroke-width="23.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M778 142 C818 132 868 154 914 168" fill="none" stroke="#1273c4" stroke-width="11.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M923.5 170.9L892.0 179.7L902.3 146.0Z" fill="#1273c4" stroke="#1273c4" stroke-width="7" stroke-linejoin="round"/>
+<rect x="1196" y="8" width="576" height="316" rx="14" fill="#fff" stroke="#c9ccd1" stroke-width="2" />
+<circle cx="1234" cy="48" r="24" fill="#1273c4"/>
+<text x="1234" y="57" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">3</text>
+<text x="1276" y="57" font-size="28" font-weight="800" fill="#101113" text-anchor="start">claude 입력</text>
+<rect x="1216" y="84" width="536" height="220" rx="8" fill="#1e1f22" stroke="#3a3d42" stroke-width="2" />
+<rect x="1217" y="85" width="168" height="218" rx="7" fill="#252629" />
+<text x="1230" y="114" font-size="15" font-weight="800" fill="#d7dadc" text-anchor="start">▾ rehearsal_shared</text>
+<rect x="1222" y="130" width="156" height="25" rx="4" fill="#094771" stroke="#8fd0ff" stroke-width="1.5" />
+<text x="1234" y="149.04" font-size="17" font-weight="600" fill="#d7dadc" text-anchor="start">▸ PM</text>
+<text x="1234" y="177.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 박부장</text>
+<text x="1234" y="205.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 이과장</text>
+<text x="1234" y="233.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 정대리</text>
+<text x="1234" y="261.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 최주임</text>
+<text x="1234" y="289.04" font-size="17" font-weight="500" fill="#d7dadc" text-anchor="start">▸ 김대표</text>
+<line x1="1384" y1="194" x2="1752" y2="194" stroke="#3a3d42" stroke-width="2"/>
+<text x="1398" y="220" font-size="15" font-weight="700" fill="#8b9095" text-anchor="start">터미널</text>
+<text x="1398" y="252" font-size="17" font-weight="700" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">PS …\PM&gt; claude</text>
+<rect x="20" y="340" width="1752" height="492" rx="14" fill="#fff" stroke="#c9ccd1" stroke-width="2" />
+<circle cx="58" cy="380" r="24" fill="#1273c4"/>
+<text x="58" y="389" font-size="26" font-weight="800" fill="#fff" text-anchor="middle">4</text>
+<text x="100" y="389" font-size="28" font-weight="800" fill="#101113" text-anchor="start">신뢰 확인 · ↓ 한 번 후 Enter</text>
+<rect x="44" y="424" width="1120" height="384" rx="8" fill="#1e1f22" stroke="#3a3d42" stroke-width="2" />
+<text x="66" y="454" font-size="20" font-weight="800" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">Accessing workspace:</text>
+<text x="66" y="480" font-size="20" font-weight="500" fill="#8b9095" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">C:\Users\내이름\Documents\rehearsal_shared\PM</text>
+<text x="66" y="506" font-size="20" font-weight="500" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace"></text>
+<text x="66" y="532" font-size="20" font-weight="700" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">Quick safety check: Is this a project you created or one you trust?</text>
+<text x="66" y="558" font-size="20" font-weight="500" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace"></text>
+<text x="66" y="584" font-size="20" font-weight="700" fill="#e0b050" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">⚠ This folder pre-approves 12 tool permissions in .claude/settings.json:</text>
+<text x="66" y="610" font-size="20" font-weight="500" fill="#8b9095" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">WebSearch, WebFetch, Bash(python ../_공용/notion_poller.py *), … and 4 more.</text>
+<text x="66" y="636" font-size="20" font-weight="500" fill="#8b9095" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">These will apply without asking. Only proceed if you trust this configuration.</text>
+<text x="66" y="662" font-size="20" font-weight="500" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace"></text>
+<text x="66" y="688" font-size="20" font-weight="800" fill="#fff" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">❯ No, exit</text>
+<text x="66" y="714" font-size="20" font-weight="700" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">  Yes, I trust this folder</text>
+<text x="66" y="740" font-size="20" font-weight="500" fill="#d7dadc" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace"></text>
+<text x="66" y="766" font-size="20" font-weight="500" fill="#8b9095" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">Enter to confirm · Esc to cancel</text>
+<rect x="54" y="668" width="330" height="28" rx="6" fill="none" stroke="#d64545" stroke-width="2.5" />
+<rect x="54" y="694" width="420" height="28" rx="6" fill="none" stroke="#8fd0ff" stroke-width="3" />
+<path d="M524 678 L524 712" fill="none" stroke="#cfe3f5" stroke-width="23.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M524 678 L524 712" fill="none" stroke="#1273c4" stroke-width="11.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M524.0 721.9L506.4 694.4L541.6 694.4Z" fill="#1273c4" stroke="#1273c4" stroke-width="7" stroke-linejoin="round"/>
+<rect x="1210" y="440" width="84" height="64" rx="12" fill="#fff" stroke="#101113" stroke-width="3" />
+<text x="1252" y="486" font-size="40" font-weight="800" fill="#101113" text-anchor="middle">↓</text>
+<text x="1318" y="486" font-size="34" font-weight="600" fill="#5b6570" text-anchor="middle">+</text>
+<rect x="1350" y="440" width="150" height="64" rx="12" fill="#fff" stroke="#101113" stroke-width="3" />
+<text x="1425" y="486" font-size="32" font-weight="800" fill="#101113" text-anchor="middle">Enter</text>
+<path d="M1360 526 L1360 590" fill="none" stroke="#cfe3f5" stroke-width="24.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M1360 526 L1360 590" fill="none" stroke="#1273c4" stroke-width="12.0" stroke-linecap="round" stroke-linejoin="round"/><path d="M1360.0 600.8L1340.8 570.8L1379.2 570.8Z" fill="#1273c4" stroke="#1273c4" stroke-width="7" stroke-linejoin="round"/>
+<rect x="1210" y="602" width="540" height="190" rx="8" fill="#1e1f22" stroke="#3a3d42" stroke-width="2" />
+<rect x="1230" y="622" width="500" height="100" rx="8" fill="none" stroke="#b4855b" stroke-width="2" />
+<text x="1250" y="660" font-size="22" font-weight="800" fill="#e0956a" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">✻ Welcome to Claude Code</text>
+<text x="1250" y="692" font-size="18" font-weight="500" fill="#8b9095" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">Sonnet 5</text>
+<rect x="1230" y="736" width="500" height="40" rx="6" fill="none" stroke="#3a3d42" stroke-width="2" />
+<text x="1248" y="764" font-size="20" font-weight="800" fill="#8b9095" text-anchor="start" font-family="'D2Coding', Consolas, 'Courier New', monospace">&gt;</text>
+</svg>
